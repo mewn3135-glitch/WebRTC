@@ -1,0 +1,19 @@
+.layout-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F5F7FA 0%, #E8EDF5 100%);
+  background-attachment: fixed;
+}
+
+.page-content {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: transparent;
+  min-height: 100vh;
+}
+
+@media (max-width: 600px) {
+  .page-content {
+    max-width: 100%;
+  }
+}
